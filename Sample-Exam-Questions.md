@@ -94,3 +94,107 @@ c.	1) - Test control, 2) - Test analysis, 3) - Test monitoring, 4) - Test implem
 
 d.	1) - Test implementation, 2) - Test design,
 3)	 - Test monitoring, 4)- Test execution.
+
+
+# Chapter 2 Testing throughout the software development life cycle
+### Question 1 Which of the following statements is true? 
+
+a. 	Overlapping test levels and test activities are more common in sequential life cycle models than in iterative incremental models.
+
+b.	The V-model is an iterative incremental life cycle model because each development activity has a corresponding test activity.
+
+c.	When completed, iterative incremental life cycle models are more I ikely to deliver the full set of features originally envisioned by stakeholders than sequential models.
+
+d.	In iterative and incremental Life cycle models, delivery of usable software to end-users is much more frequent than in sequential models.
+
+### Question 2 What level of testing is typically performed by system administration staff? 
+
+a. 	Regulatory acceptance testing.
+
+b.	System testing.
+
+c. 	System integration testing.
+
+d.	Operational acceptance testing.
+
+### Question 3 Which of the following is a test type?
+
+a. 	Component testing.
+
+b. 	Functional testing.
+
+c.	System testing.
+
+d.	Acceptance testing.
+
+### Question 4 Consider the three triggers for maintenance, and match the event with the correct trigger: 
+
+1.	Data conversion from one system to another.
+
+2.	Upgrade of COTS software.
+
+3.	Test of data archiving.
+
+4.	System now runs on a different platform and operating system.
+
+5.	Testing restore or retrieve procedures.
+
+6.	Patches for security vulnerabilities.
+
+a.	Modification: 2 and 3, Migration: 1 and 5, Retirement: 4 and 6.
+
+b.	Modification: 2 and 6, Migration: 1 and 4, Retirement: 3 and 5.
+
+c.	Modification: 2 and 4, Migration: 1 and 3, Retirement: 5 and 6.
+
+d.	Modification: 1 and 5, Migration: 2 and 3, Retirement: 4 and 6.
+
+Question 5 Which of these is a functional test?
+
+a.	Measuring response time on an online booking system.
+
+b.	Checking the effect of high volumes of traffic in a call centre system.
+
+c.	Checking the online bookings screen information and the database contents against the information on the letter to the customers.
+
+d.	Checking how easy the system is to use, particularly for users with disabilities such as impaired vision.
+
+### Question 6 Which of the following is true, regarding the process of testing emergency fixes?
+
+a.	There is no time to test the change before it goes live, so only the best developers should do this work and should not involve testers as they slow down the process.
+
+b.	Just run the retest of the defect actually fixed.
+
+c.	Always run a full regression test of the whole system in case other parts of the system have been adversely affected.
+
+d.	Retest the changed area and then use risk assessment to decide on a reasonable subset of the whole regression test to run in case other parts of the system have been adversely affected.
+
+### Question 7 A regression test:
+
+a.	Is only run once.
+
+b.	Will always be automated.
+
+c.	Will check unchanged areas of the software to see if they have been affected.
+
+d.	Will check changed areas of the software to see if they have been affected.
+
+### Question 8 Non-functional testing includes:
+
+a.	Testing to see where the system does not function correctly.
+
+b.	Testing the quality attributes of the system including reliability and usability.
+
+c.	Gaining user approval for the system.
+
+d.	Testing a system feature using only the software required for that function.
+
+Question 9 Beta testing is:
+
+a.	Performed by customers at their own site.
+
+b. 	Performed by customers at the software developer's site.
+
+c.	Performed by an independent test team.
+
+d.	Useful to test software developed for a specific customer or user.
