@@ -75,3 +75,22 @@ b.	Explaining test results in a neutral fashion.
 c.	Identifying potential customer work-arounds # for bugs.
 
 d.	Promoting better quality software whenever possible.
+
+### Question 8 Given the following test work products, identify the major activity in a test process that produces it. 
+
+l. Test execution schedule.
+
+2.	Test cases.
+
+3.	Test progress reports.
+
+4.	Defect reports.
+
+a.	1) - Test planning, 2) - Test design 3) - Test execution, 4) - Test implementation.
+
+b.	1) - Test execution, 2) - Test analysis 3) - Test completion, 4) - Test execution.
+
+c.	1) - Test control, 2) - Test analysis, 3) - Test monitoring, 4) - Test implementation.
+
+d.	1) - Test implementation, 2) - Test design,
+3)	 - Test monitoring, 4)- Test execution.
