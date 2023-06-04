@@ -189,7 +189,7 @@ c.	Gaining user approval for the system.
 
 d.	Testing a system feature using only the software required for that function.
 
-Question 9 Beta testing is:
+### Question 9 Beta testing is:
 
 a.	Performed by customers at their own site.
 
@@ -198,3 +198,152 @@ b. 	Performed by customers at the software developer's site.
 c.	Performed by an independent test team.
 
 d.	Useful to test software developed for a specific customer or user.
+
+# Chapter 3 Static techniques
+
+### Question 1 Which of the following artefacts can NOT be examined using review techniques? 
+
+a.	Software code.
+
+b.	User story. 
+
+c. 	Test designs.
+
+d.	User's intentions
+
+### Question 2 Which of the following are the main activities of the work product review process? 
+
+I. Planning.
+
+2.	Initiate review.
+
+
+3.	Select reviewers.
+
+4.	Individual review.
+
+5.	Review meeting.
+
+6.	Evaluating review findings against exit criteria.
+
+7.	Issue communication and analysis.
+
+8.	Fixing and reporting.
+
+a.	I, 2, 4, 7, 8.
+
+b.	2, 3, 4, 5, 8.
+
+C. 1, 2, 3, 5, 7.
+
+d. 1, 4, 5, 6, 7.
+
+### Question 3 Which statement about static and dynamic testing is True? 
+
+a.	Static testing and dynamic testing have different objectives.
+
+b.	Static testing and dynamic testing find the same types of defect.
+
+c.	Static testing identifies defects through failures; dynamic testing finds defects directly. 
+
+d. 	Static testing can find some types of defect with less effort than dynamic testing.
+
+### Question 4 What statement about reviews is True?
+
+a.	Inspections are led by a trained moderator, but this is not necessary for technical reviews.
+
+b.	Technical reviews are led by a trained leader, inspections are not.
+
+c.	In a walkthrough, the author does not attend.
+
+d.	Participants for a walkthrough always need to be thoroughly trained.
+
+### Question 5 Which statement below is True?
+
+a.	Management ensures effective running of review meetings; the review leader decides who will be involved.
+
+b.	Management is responsible for review planning; the facilitator monitors ongoing cost effectiveness.
+
+c. 	Management organizes when and where reviews will take place; the review leader assigns staff, budget and time.
+
+d.	Management decides on the execution of reviews; the facilitator is often the person on whom the success of the review depends.
+
+### Question 6 Match the following characteristics with the type of review. 
+
+I. Led by the author.
+
+2.	Undocumented.
+
+3. 	Reviewers are technical peers of the author.
+
+4. 	Led by a trained moderator or leader.
+
+5.	Uses entry and exit criteria.
+
+INSP: Inspection
+
+TR: Technical review
+
+IR: Informal review
+
+W: Walkthrough
+
+a.	INSP: 4, TR: 3, IR: 2 and 5, W: 1
+
+b. 	INSP: 4 and 5, TR: 3, IR: 2, W: I
+
+c. 	INSP: I and 5, TR: 3, IR: 2, W: 4
+
+d.	INSP: 5, TR: 4, IR: 3, W: I and 2
+
+### Question 7 Which of the following statements about success factors in reviews are True? 
+
+1.	Reviewers should try to review as much of the work product as they can.
+
+2.	The author acknowledges and appreciates defects found in their work.
+
+3. 	Each review has clear objectives, which are communicated to the reviewers.
+
+4. 	Testers are not normally involved in reviews, as their work focuses on test design.
+
+5. 	Checklists should be standardized and used for all types of work product.
+
+a.	2 and 3. 
+
+b. 	l, 2 and 3. 
+
+c. 	1, 2 and 4.
+
+d.	2, 3 and 5.
+
+### Question 8 Which review technique is this: reviewing a requirements specification or user story from the point of view of an end-user of the system, using a checklist? 
+
+a.	Checklist-based.
+
+b.	Role-based.
+
+c.	Perspective-based.
+
+d.	Scenario-based.
+
+### Question 9 Consider the following specification for review: 
+When you sign up, you must give your first and last name, postal address, phone number, email address and password. When you log in, you must give your last name, phone number and password. You are Jogged in until you select Log Out followed by answering 'Yes' to 'Are you sure?' When you are logged in, you can update your details, but you need to confirm the change by entering a secure code sent to your phone. You then need to log in again. 
+The following are potential defects in the specification: 
+
+1.	Incorrect timeout for the secure code sent to the phone.
+
+2.	Buffer overflow for lengthy postal address.
+
+3.	Cannot change your phone number, as the code is sent to the old number.
+
+4.	Details are stored as an additional entry in the database for every change.
+
+Which of the potential detects above would be most likely to be found by a review performed by developers? 
+
+a.	2 and 3.
+
+b.	2, 3 and 4.
+
+c.	1, 2 and 4.
+
+d.	1 and 4.
