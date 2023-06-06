@@ -22,3 +22,10 @@
 ![image](https://github.com/idavidov13/ISTQB-Foundation/assets/118520300/9638d4d4-1e0b-4877-a8c5-d2c5a6ffcc6b)
 ![image](https://github.com/idavidov13/ISTQB-Foundation/assets/118520300/75763215-f5f5-4798-9928-4f06c77c54d5)
 ![image](https://github.com/idavidov13/ISTQB-Foundation/assets/118520300/409baba3-473d-45c1-a4dd-69adb40ba29f)
+
+# Chapter 5 Test Management
+![image](https://github.com/idavidov13/ISTQB-Foundation/assets/118520300/4e0c10be-624c-4aad-bcf1-029d16c97ba0)
+![image](https://github.com/idavidov13/ISTQB-Foundation/assets/118520300/cd082bbe-e4f9-4cb9-b70c-66d95997d4f5)
+![image](https://github.com/idavidov13/ISTQB-Foundation/assets/118520300/ea0e4c28-a28d-48d3-9401-65f6e9835847)
+
+
