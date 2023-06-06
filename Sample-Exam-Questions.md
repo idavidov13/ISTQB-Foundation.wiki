@@ -28,4 +28,5 @@
 ![image](https://github.com/idavidov13/ISTQB-Foundation/assets/118520300/cd082bbe-e4f9-4cb9-b70c-66d95997d4f5)
 ![image](https://github.com/idavidov13/ISTQB-Foundation/assets/118520300/ea0e4c28-a28d-48d3-9401-65f6e9835847)
 
-
+# Tool support for testing
+![image](https://github.com/idavidov13/ISTQB-Foundation/assets/118520300/f4abcebd-5b79-493a-b606-5a398302d645)
