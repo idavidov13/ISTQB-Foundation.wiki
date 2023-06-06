@@ -30,3 +30,15 @@
 
 # Tool support for testing
 ![image](https://github.com/idavidov13/ISTQB-Foundation/assets/118520300/f4abcebd-5b79-493a-b606-5a398302d645)
+
+# Mock Exam
+![image](https://github.com/idavidov13/ISTQB-Foundation/assets/118520300/fd0d8ad7-f35b-426d-b983-158464e6bddc)
+![image](https://github.com/idavidov13/ISTQB-Foundation/assets/118520300/7e094411-052c-434f-8451-ff0865a18e7c)
+![image](https://github.com/idavidov13/ISTQB-Foundation/assets/118520300/0ec71e92-a543-4c61-b60a-c6004142db87)
+![image](https://github.com/idavidov13/ISTQB-Foundation/assets/118520300/4207db54-3942-47ac-adf1-e4cb0737acf3)
+![image](https://github.com/idavidov13/ISTQB-Foundation/assets/118520300/f571b668-d2e3-4555-9261-8334611948a0)
+![image](https://github.com/idavidov13/ISTQB-Foundation/assets/118520300/8fefa4fc-78d1-412b-82a2-b64172f466c8)
+![image](https://github.com/idavidov13/ISTQB-Foundation/assets/118520300/a1fc811f-bf70-48e5-8187-b3feb7817f89)
+![image](https://github.com/idavidov13/ISTQB-Foundation/assets/118520300/bf3fecc7-781c-440e-b3fa-9140c40994bb)
+![image](https://github.com/idavidov13/ISTQB-Foundation/assets/118520300/cc65775c-14a9-4c15-a797-bad56e9257ac)
+
